@@ -1,0 +1,56 @@
+<html>
+<head>
+<title>form</title>
+<style>
+body{
+background-image:url(pic1.png);
+ background-repeat: no-repeat; 
+background-size: cover;
+ background-position: center; 
+background-attachment: fixed; 
+}
+</style>
+</head>
+<body>
+<h2><strong><center>Form</center><strong></h2>
+<form>
+<h1 id="message">click continue to finish the form</h1>
+<div class="radio-group"><br>
+  <label><input type="radio" name="q1" value="A"> male</label>
+  <label><input type="radio" name="q1" value="B"> female</label><br>
+</div><br>
+
+<label for="name">Name:</label>
+<input type="text" id="stuname" name="stuname" required><br><br>
+<label for="email">Email:</label>
+<input type="email" id="email" name="email" required><br><br>
+<label for="message">Message:</label>
+<input type="message" id="message" name="message" ><br><br>
+<label for ="age">Age:</label>
+<input type="number" id="number" name="number" min="13" max="100" required><br><br>
+<label for="state">Choose your state:</label>
+
+<select name="state" id="state">
+  <option value="Tamil Nadu">Tamil Nadu</option>
+  <option value="Andhra pradesh">Andhra pradesh</option>
+  <option value="kerala">Kerala</option>
+  <option value="karnataka">karnataka</option>
+</select><br><br>
+
+
+<label for="password" >Password:</label>
+<input type="password" name="password" minlength="6" required><br>
+
+
+</form>
+<button><on onclick="changeText()">continue</button>
+<script>
+function changeText()
+{
+document.getElementById("message").innerHTML="thanks :)";
+}
+
+</script> 
+
+</body>
+</html>
